@@ -2,12 +2,12 @@
   "repo": "smilinTux/skmemory",
   "branch": "main",
   "path": "docs",
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "note": "Committed fallback for the /docs viewer when the GitHub Contents API is unavailable or rate-limited. Regenerate from: python docs-manifest-gen.py smilinTux/skmemory --out docs-manifest.json",
   "docs": [
     {
       "name": "AGENT_REFACTOR_CHANGES.md",
-      "title": "AGENT REFACTOR CHANGES"
+      "title": "SKMemory Agent Refactoring - Code Changes Summary"
     },
     {
       "name": "ARCHITECTURE.md",
@@ -19,7 +19,7 @@
     },
     {
       "name": "DERIVED_STORE_INVENTORY.md",
-      "title": "DERIVED STORE INVENTORY"
+      "title": "Derived-Store Inventory (forget-cascade)"
     },
     {
       "name": "FORTRESS_SOP.md",
@@ -35,15 +35,15 @@
     },
     {
       "name": "PQC_SEALING.md",
-      "title": "PQC SEALING"
+      "title": "At-Rest Sealing Seam (PQC-ready)"
     },
     {
       "name": "PROVENANCE_AND_CLOSURE_DESIGN.md",
-      "title": "PROVENANCE AND CLOSURE DESIGN"
+      "title": "skmemory — Provenance Admission + Arc Closure (design note)"
     },
     {
       "name": "RUNBOOK-restore.md",
-      "title": "RUNBOOK Restore"
+      "title": "Runbook: restore an agent's memory from backup (drilled)"
     },
     {
       "name": "SHADOW_READ.md",
@@ -51,7 +51,7 @@
     },
     {
       "name": "admission_policy.md",
-      "title": "Admission Policy"
+      "title": "skmemory — admission policy"
     },
     {
       "name": "skmem-pg-local-rebuild-remediation.md",
